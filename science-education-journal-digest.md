@@ -15276,3 +15276,178 @@ Crossref 未发现新增；官网访问受限。
 - **K-12 STEM 教育**：土耳其三至十二年级研究区分数学幸福感的七个维度，高中生与较低学段学生的差异尤其值得关注。
 - **学习科学／科学概念学习相关阅读**：PISA 研究区分一般能力观念与学科特定观念；它直接研究数学成绩，不是科学概念转变证据。
 - **教学设计／教师教育**：两篇都可用于反思学习环境与动机，但不能据此声称特定教学干预能提升幸福感或成绩。
+
+## 2026-12-02 推送
+
+### 推送记录
+
+- 推送日期：2026-12-02（Asia/Shanghai）。上次成功记录为 2026-11-25；11 月 26 日至 12 月 1 日没有日志，本轮合并补查，不补造逐日推送。
+- Crossref 主检索覆盖：2026-11-25 至 2026-12-02；补充检索覆盖：2026-11-18 至 2026-12-02（回溯 14 天，日期含端点）。按首次在线发表日判断新旧，不以索引更新或未来期次日期代替。
+- 新增 17 篇，实际展开 16 篇，因每刊最多 3 篇未展开 1 篇。合并候选 35 条，排除 10 条历史 DOI 重复、7 篇 APS 仅录用稿及 1 条期次信息。所有展开文章均取得 abstract；无 DOI 缺失，未发现需人工裁决的疑似重复。
+- 跨全部期刊 ISSN 的 Crossref 批量复核：主窗口 21 条、14 天窗口 35 条（含历史记录、仅录用稿及期次信息，并非新增数）。APS 以官网正式发表记录优先；JRST 的 Issue Information 不计文章。Taylor & Francis 官网访问受限，“无新增”仅指可取得的 Crossref 记录；JRST Early View 访问受限，已补查 current issue。
+- GitHub同步：本地保存后待提交推送。
+- GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
+
+| 期刊（优先级） | 新增 | 数据来源及核实情况 |
+|---|---:|---|
+| Journal of Science Education and Technology | 2 | Crossref + 14 天官网补查；[Springer latest](https://link.springer.com/journal/10956/articles) |
+| Physical Review Physics Education Research | 2 | Crossref + 14 天官网补查；[Recent](https://journals.aps.org/prper/recent) 与 [Accepted](https://journals.aps.org/prper/accepted) 区分核验 |
+| International Journal of Science Education | 0 | Crossref 主检索 + 14 天 Crossref 补查；[官网](https://www.tandfonline.com/toc/tsed20/0/0)访问受限 |
+| Science Education | 2 | Crossref + 14 天官网补查；[Early View](https://onlinelibrary.wiley.com/toc/1098237x/0/0) |
+| Journal of Research in Science Teaching (JRST) | 0 | Crossref + 14 天官网补查；[current issue](https://onlinelibrary.wiley.com/toc/10982736/current)，Early View 受限 |
+| British Journal of Educational Technology (BJET) | 2 | Crossref + 14 天官网补查；[Early View](https://bera-journals.onlinelibrary.wiley.com/toc/14678535/0/0) |
+| International Journal of STEM Education | 4 | Crossref + 14 天官网补查；[Springer article listing](https://link.springer.com/journal/40594/articles)，展开 3 篇 |
+| Research in Science Education | 3 | Crossref + 14 天官网补查；[Springer latest](https://link.springer.com/journal/11165/articles) |
+| International Journal of Science and Mathematics Education (IJSME) | 1 | Crossref + 14 天官网补查；[Springer latest](https://link.springer.com/journal/10763/articles) |
+| Studies in Science Education | 0 | Crossref 主检索 + 14 天 Crossref 补查；[官网](https://www.tandfonline.com/toc/rsse20/0/0)访问受限 |
+| Instructional Science | 1 | Crossref + 14 天官网补查；[Springer latest](https://link.springer.com/journal/11251/articles) |
+
+### 1. Journal of Science Education and Technology
+
+#### 1. From Motivation to AI Ethical Literacy in Elementary Science Education: A Moderated Mediation Analysis of Critical Thinking and Cognitive Load
+
+- 作者：Xiaoyan Chu；首次在线发表：2026-12-01；DOI：10.1007/s10956-026-10376-8。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1007/s10956-026-10376-8)。
+- 英文 abstract 要点（复述）：Questionnaires from 416 sixth-graders linked science motivation to perceived AI ethical literacy, partly through critical thinking. Cognitive load moderated the paths differently. These self-report associations do not establish causal effects.
+- 易读版中文摘要：研究在 AI 支持的科学探究任务中调查华东一所小学的 416 名六年级学生，用结构方程模型考察动机、批判性思维、认知负荷与自报 AI 伦理素养的关系。动机与伦理素养正相关，并存在经批判性思维的间接关联；高负荷下，动机与批判性思维的联系较弱，而批判性思维与伦理素养的联系较强。结果提示要综合考虑动机、思考质量和任务负荷，但不能据此断言增加负荷能提高伦理能力。
+
+#### 2. A Web-Based Decision Support System for Strengthening Computational Thinking and Climate Literacy of Prospective Physics Teachers
+
+- 作者：Melly Ariska、Sardianto Markos Siahaan、Hamdi Akhsan、Iin Seprina、Alfin Suhanda、Suhadi Suhadi、Jesi Pebralia、Arini Rosa Sinensis；首次在线发表：2026-11-30；DOI：10.1007/s10956-026-10375-9。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1007/s10956-026-10375-9)。
+- 英文 abstract 要点（复述）：A mixed-methods study involved 100 prospective physics teachers using a climate-focused decision support system. Pre/post scores increased across computational-thinking dimensions; reflective feedback examined perceived benefits and teaching implications.
+- 易读版中文摘要：作者设计并使用面向气候问题的网页决策支持系统，让 100 名物理准教师处理数据、建模和决策。研究结合前后测、相关分析与反思反馈，发现多项计算思维得分上升，其中综合计算思维和算法设计变化较大。这为把气候议题与教师数字能力培养结合提供设计参考；摘要未提供对照组证据，不能把变化完全归因于系统，也不补推未明确报告的气候素养效果。
+
+### 2. Physical Review Physics Education Research
+
+#### 1. Layered structure of advice-seeking across instructor, group, and cross-group ties in undergraduate physics laboratories
+
+- 作者：Pablo De Ruyt、Cecilia Stari、Javier Pulgar、Diego Ramírez、Cristian Candia；正式发表：2026-12-01；DOI：10.1103/j34h-jppd。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://journals.aps.org/prper/abstract/10.1103/j34h-jppd)。
+- 英文 abstract 要点（复述）：Longitudinal networks of 98 engineering students revealed stronger help-seeking ties to instructors and lab partners than across groups. Self-efficacy related to selective advice targeting, not simply greater interaction intensity.
+- 易读版中文摘要：研究追踪两所公立大学十个实验班的 98 名工程学生，分析 1,009 条有向求助关系。学生持续较多地向本组伙伴和教师求助，跨组联系更多但较弱；自我效能较高者更有选择地联系常被求助的人。教学启示是同时关注教师、本组与跨组支持网络，不能仅凭互动总量判断参与质量；研究呈现关联而非干预效果。
+
+#### 2. Characterizing the cognitive, social, and affective behaviors of student groups in a real-world problem-solving classroom
+
+- 作者：Gabriel DiQuattro、Steven Cortez、Aidan Sprenkle、Eric Burkholder；正式发表：2026-12-01（此前仅录用，本轮核验为正式版本）；DOI：10.1103/3c3g-qt8l。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://journals.aps.org/prper/abstract/10.1103/3c3g-qt8l)。
+- 英文 abstract 要点（复述）：Analysis of three physics groups solving contextualized problems found distinct cognitive, social, and emotional patterns. Frustration and uneven cognitive contributions coexisted with psychological safety and cohesion.
+- 易读版中文摘要：作者分析大学入门物理中三个小组处理真实情境问题的互动，从认知、社会与情绪三个维度观察其自我组织。各组优势和分工不同，即使出现挫折、认知任务承担不均，仍能保持心理安全与社会凝聚。它提醒教师不要把“气氛融洽”直接等同于认知参与公平；三个案例也不能证明这种教学对所有学生都有相同效果。
+
+### 3. International Journal of Science Education
+
+无新增（Crossref 可取得记录）；官网访问受限。
+
+### 4. Science Education
+
+#### 1. Between Rhetoric and Practice: Epistemic Compression of Scientific Models in Elementary Classrooms
+
+- 作者：Valeria Edelsztein；首次在线发表：2026-11-30；DOI：10.1002/sce.70119。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://onlinelibrary.wiley.com/doi/10.1002/sce.70119)。
+- 英文 abstract 要点（复述）：A qualitative study of 21 teachers compared stated modeling commitments with classroom enactment. Institutional routines redirected revisable explanations toward stable products and teacher authority, conceptualized as epistemic compression.
+- 易读版中文摘要：研究对四至七年级的 21 名教师开展 42 次访谈、63 次课堂观察，比较他们口头认同的模型观与实际教学。课堂中可见建模循环截短、重外形和美观、权威重新集中等模式。作者以“认识论压缩”解释这一落差：课时、评分和可见作品等制度要求，使开放的模型修订活动变成较固定的产出，而不宜简单责怪教师“不懂建模”。
+
+#### 2. Climate Change Educator Identity as Meshwork of Becoming: A Multidimensional Framework for Transformative Teacher Development
+
+- 作者：Amal Ibourk、Sukanya Chakraborty、Patrick Sonde；首次在线发表：2026-11-27；DOI：10.1002/sce.70115。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://onlinelibrary.wiley.com/doi/10.1002/sce.70115)。
+- 英文 abstract 要点（复述）：This theoretical paper integrates identity and climate-education scholarship into cognitive, emotional, behavioral, social, and professional dimensions. It proposes six testable propositions rather than reporting an intervention evaluation.
+- 易读版中文摘要：文章提出气候变化教育者身份的五维框架，把知识、情绪、行动、社会关系和职业发展放在政治与制度情境中理解。作者强调这些维度并非简单累加：懂得更多可能更焦虑，坚持正义也可能遭遇阻力。框架提供六条可检验命题，为教师教育设计提供思路；这是一项理论建构，不是证明培训有效的实证试验。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增。Crossref 新条目为期次信息，已排除；current issue 的研究文章已在历史记录中，Early View 访问受限。
+
+### 6. British Journal of Educational Technology (BJET)
+
+#### 1. Analysing cognitive and social presences in a 3D immersive learning environment: An intelligent multimodal learning analytics approach
+
+- 作者：Ying Que、Lei Tao、Mutlu Cukurova、Yanjie Song；首次在线发表：2026-11-27；DOI：10.1111/bjet.70102。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70102)。
+- 英文 abstract 要点（复述）：Data from 136 university students' immersive science projects supported testing eight GenAI coding prompts. Human–AI agreement varied by modality; few-shot examples improved reliability, while reasoning prompts mainly increased transparency.
+- 易读版中文摘要：136 名大学生在三维平台完成火箭发射原理项目，研究者用聊天、点击流和白板数据测试 AI 对认知与社会临场感的编码。点击流与白板上的人机一致性较稳定，聊天更不稳定；少样本示例有助可靠性，显式推理提示主要提升可检查性。研究支持保留人工复核的多模态分析流程，并不说明沉浸环境或 AI 本身提高了学习成绩。
+
+#### 2. Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development
+
+- 作者：Jianxin Shang、Wei Wang、Jingwen Wang、Xiaohui Chen；首次在线发表：2026-11-26；DOI：10.1111/bjet.70103。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://bera-journals.onlinelibrary.wiley.com/doi/10.1111/bjet.70103)。
+- 英文 abstract 要点（复述）：In a four-week single-group study with 24 deaf or hard-of-hearing secondary students, only computational thinking improved significantly among literacy dimensions. Critical AI engagement correlated with broader gains, with metacognitive moderation.
+- 易读版中文摘要：24 名聋或重听中学生参加四周混合学习，结合视频自学与结构化 AI 任务。数字素养中只有计算思维显著提高；谨慎、反思性地检查 AI 输出与总体进步正相关，协作使用的益处还与元认知水平有关。结果强调任务结构和元认知支架的重要性，但样本小且没有对照组，不能据此认定 AI 普遍提升数字素养。
+
+### 7. International Journal of STEM Education
+
+#### 1. Teacher noticing to increase STEM access for early learners
+
+- 作者：Alison Munzer、Jabari Mahiri、Ilke Bayazitli；首次在线发表：2026-12-01；DOI：10.1186/s40594-026-00650-x。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1186/s40594-026-00650-x)。
+- 英文 abstract 要点（复述）：Video-based noticing interviews examined equitable STEM teaching with four- to six-year-olds. Routine critical events revealed how social-emotional support, productive struggle, and knowledge of children informed access.
+- 易读版中文摘要：这项质性研究使用课后 STEM 活动录像和教师注意访谈，考察教师如何看见、解释并回应四至六岁儿童的参与机会。日常而细微的关键事件帮助教师反思社会情绪支持、允许有成效的困难，以及深入了解儿童的作用。价值在于呈现公平教学如何落实到具体互动，而不是量化证明一套注意训练提升了儿童成绩。
+
+#### 2. Curriculum-grounded retrieval-augmented generation in programming education: Response quality, student perceptions, and performance in a randomized controlled trial
+
+- 作者：Ting-Ting Wu、Hsin-Yu Lee；首次在线发表：2026-12-01；DOI：10.1186/s40594-026-00664-5。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1186/s40594-026-00664-5)。
+- 英文 abstract 要点（复述）：A randomized trial with 106 Python students compared an integrated curriculum-grounded chatbot with a standard chatbot. The integrated system reduced out-of-scope constructs and improved coursework outcomes; retrieval's independent contribution and mediation sequence were not isolated.
+- 易读版中文摘要：106 名 Python 初学者被随机分配使用普通聊天机器人或结合课程检索、来源引用、范围约束、固定格式与不确定性提示的系统。专家评定的超纲编程构件占比为 7% 对 38%；整合系统组项目完成更多、更早，代码测试通过率也较高。证据支持这套组合配置在该课程中的效果，但不能单独归功于检索，也未证明“回答质量→信任→表现”的因果链。
+
+#### 3. Examining university students’ interest in AI, computer science, and STEM
+
+- 作者：Arne Bewersdorff、Xiaoming Zhai、Marie Hornberger、Claudia Nerdel；首次在线发表：2026-11-30；DOI：10.1186/s40594-026-00656-5。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1186/s40594-026-00656-5)。
+- 英文 abstract 要点（复述）：A cross-sectional survey of 397 German and US students supported distinct, correlated AI, computer-science, and STEM interests. AI interest showed weaker demographic and social-norm associations than computer-science interest.
+- 易读版中文摘要：研究用德国和美国 397 名大学生的问卷，比较 AI、计算机科学与 STEM 兴趣的结构。三者相关但可区分；AI 兴趣与性别、学科及社会期待的联系通常弱于计算机科学兴趣。AI 因而可能成为技术学习的额外入口，但这是横断面关联，不能推出开设 AI 课程必然消除性别或学科差距。
+
+另有 1 篇未展开（按最新日期优先选择以上 3 篇；下列 DOI 已记录去重）：Mary A. Kahraman、Tasneem F. Mohammed、C. Jynx Weaver、Katelyn M. Cooper，2026-11-25，Coping strategies used by science graduate students with depression in U.S. research environments，DOI：[10.1186/s40594-026-00660-9](https://link.springer.com/article/10.1186/s40594-026-00660-9)。数据来源：Crossref + 14 天官网补查。
+
+### 8. Research in Science Education
+
+#### 1. Scaffolding Students’ Construction of Scientific Explanations Using a Principle–pattern-in-data–reasoning–outcome (PPRO) Approach in Science Lessons
+
+- 作者：Joonhyeong Park、Kok-Sing Tang、Chew Lee Teo、Kia Siang Ong；首次在线发表：2026-12-01；DOI：10.1007/s11165-026-10390-1。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1007/s11165-026-10390-1)。
+- 英文 abstract 要点（复述）：Three Singapore secondary classrooms illustrated a PPRO explanation scaffold. Multimodal discourse analysis showed how teachers connected principles, measured variables, data patterns, and reasoning during inquiry.
+- 易读版中文摘要：作者在“原理—推理—结果”框架中加入“数据模式”，提出 PPRO，帮助学生把调查过程与科学解释连接起来。对新加坡三个中学科学课堂的多层次、多模态话语分析显示，教师会突出相关原理、明确测量变量，并引导多模态推理。这是一项案例研究，展示支架如何组织探究话语，而非对学习增益的对照试验。
+
+#### 2. Effects of C-STEM Projects on High School Students’ Interest in STEM Careers
+
+- 作者：Ning Wang、Aik-Ling Tan、Chunyan Feng、Yingying Tang、Yuanhan Huang、Wei Duan；在线发表：2026-12-01（官网类型标为 Manuscript）；DOI：10.1007/s11165-026-10393-y。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1007/s11165-026-10393-y)。
+- 英文 abstract 要点（复述）：Career-contextualized STEM projects involved 152 tenth-graders and four teachers in two Hunan schools. Surveys and interviews indicated stronger career interest and perceptions, but no significant self-efficacy improvement.
+- 易读版中文摘要：研究把职业情境和职业信息嵌入 STEM 项目，在湖南两所高中实施，参与者为 152 名高一学生和四名教师。问卷与访谈显示职业兴趣、职业认知改善，一些女生的性别刻板印象减弱，但 STEM 自我效能没有显著提高。职业兴趣与能力信念不能混为一谈，推广时也要考虑实施挑战。
+
+#### 3. Who is a Geoscientist? Uncovering Conceptual Profiles in Undergraduate Student Drawings of Geoscientists
+
+- 作者：Deepika Menon、William L. Romine；首次在线发表：2026-11-26；DOI：10.1007/s11165-026-10391-0。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1007/s11165-026-10391-0)。
+- 英文 abstract 要点（复述）：Pre/post drawings from 94 students across five geoscience courses yielded three conception profiles through latent-class and qualitative analyses. Drawings reflected conceptual, situational, and cultural contexts; the abstract does not quantify overall improvement.
+- 易读版中文摘要：94 名学生在五门地球科学入门课程前后画出“地球科学家”。潜在类别分析及质性分析分出一般、较深入、朴素或不清晰三类观念，并考察学期前后的类别分布。研究强调绘画受到概念、情境和文化背景共同影响，可作为诊断职业形象的工具；摘要未明确报告整体改善幅度，不据此声称课程显著改变了所有学生的认识。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+#### 1. Teacher Self-Efficacy, Students’ Mathematic Efficacy and Psychological Needs: The Role of Need-Supportive Teaching in Mathematics Classrooms
+
+- 作者：Yu Wu、Yonghong Xu、Qiang Cheng；首次在线发表：2026-12-01；DOI：10.1007/s10763-026-10751-2。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1007/s10763-026-10751-2)。
+- 英文 abstract 要点（复述）：Cross-sectional multilevel modeling of 2,613 Shanghai students and 85 teachers linked teacher efficacy indirectly to student efficacy and need satisfaction through need-supportive teaching. Direct paths were not significant in the model.
+- 易读版中文摘要：研究在上海二次方程教学情境中调查 2,613 名初中生与 85 名数学教师。多层模型显示，教师自我效能与自主支持、能力支持及积极师生关系构成的需求支持型教学正相关；后者又与学生数学效能、心理需求满足相关。模型中的直接联系不显著。结果提示教师发展应同时关注信念与具体教学支持，但横断面中介模型不证明因果机制。
+
+### 10. Studies in Science Education
+
+无新增（Crossref 可取得记录）；官网访问受限。
+
+### 11. Instructional Science
+
+#### 1. Thematic diversity of examples aids university students in recognizing instances of abstract concepts beyond the domains of the examples
+
+- 作者：Verónica D’Angelo、Máximo Trench；首次在线发表：2026-11-26（期次为 2027 年）；DOI：10.1007/s11251-026-09830-2。
+- 数据来源：Crossref + 14 天官网补查；[文章与摘要](https://link.springer.com/article/10.1007/s11251-026-09830-2)。
+- 英文 abstract 要点（复述）：Experiments with 60 and 72 undergraduates compared same-domain with thematically varied examples. Variation improved recognition of concepts in unrepresented domains without detected costs on studied-domain cases or near-miss rejection.
+- 易读版中文摘要：两个实验分别招募 60 与 72 名健康科学本科生，比较同一主题与跨主题的例子能否帮助理解抽象关系概念。多主题例子提高了对未教领域中新实例的分类能力，未发现对原领域识别或排除近似反例的代价；第二个实验在更少提示下重复结果。对教学设计的启发是围绕共同结构变换例子主题，但不能直接推成所有年龄和学科都同样有效。
+
+### 今日重点
+
+- **K-12 科学教育／科学概念学习／实验与探究**：PPRO 把数据模式纳入解释支架；小学建模研究则提醒关注评价与课堂常规如何压缩模型修订空间。
+- **教师教育／STEM 公平**：幼儿教师注意研究和气候教育者身份框架，分别呈现具体互动与专业身份层面的设计问题；后者是理论框架。
+- **科学技术与 AI**：课程约束型聊天机器人随机试验值得重点阅读；小学 AI 伦理问卷与聋或重听学生小样本研究需保留相关性和设计限制。
+- **学习科学／教学设计**：多主题例子有助跨领域概念识别；物理小组研究提示心理安全、认知参与公平与求助网络是不同维度。
+- **STEM 生涯与动机**：职业情境项目提高兴趣但未显著提升自我效能；AI 兴趣也不能简单由计算机科学或一般 STEM 兴趣代替。
