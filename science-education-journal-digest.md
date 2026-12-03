@@ -15451,3 +15451,77 @@ Crossref 未发现新增；官网访问受限。
 - **科学技术与 AI**：课程约束型聊天机器人随机试验值得重点阅读；小学 AI 伦理问卷与聋或重听学生小样本研究需保留相关性和设计限制。
 - **学习科学／教学设计**：多主题例子有助跨领域概念识别；物理小组研究提示心理安全、认知参与公平与求助网络是不同维度。
 - **STEM 生涯与动机**：职业情境项目提高兴趣但未显著提升自我效能；AI 兴趣也不能简单由计算机科学或一般 STEM 兴趣代替。
+
+## 2026-12-03 推送
+
+### 推送记录
+
+- 推送日期：2026-12-03（Asia/Shanghai）。Crossref 主检索：2026-12-02 至 2026-12-03；补充检索：2026-11-19 至 2026-12-03（回溯 14 天，含端点）。
+- 11 本期刊均未发现可核实且未记录的新发表文章；实际展开 0 篇，因单刊上限未展开 0 篇。Crossref 合并候选 31 条：24 条 DOI 已记录，6 篇为 APS 仅录用稿，1 条为期次信息。没有需要人工裁决的疑似重复，候选均有 DOI。
+- 主窗口唯一候选在 APS 官网仍标为 Accepted，Crossref 日期与录用日相同，不作为发表日。以官网正式发表记录为准。
+- GitHub同步：本地记录已保存，待推送。
+- GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
+
+| 期刊（优先级） | 新增 | 数据来源及核实情况 |
+|---|---:|---|
+| Journal of Science Education and Technology | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10956/articles) |
+| Physical Review Physics Education Research | 0 | Crossref + 14 天官网补查；[Recent](https://journals.aps.org/prper/recent) 与 [Accepted](https://journals.aps.org/prper/accepted) 分开核验 |
+| International Journal of Science Education | 0 | Crossref 主检索 + 14 天 Crossref 补查；[官网最新文章列表](https://www.tandfonline.com/action/showAxaArticles?journalCode=tsed20)及 RSS 未能读取 |
+| Science Education | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/1098237x/0/0) |
+| Journal of Research in Science Teaching (JRST) | 0 | Crossref + 14 天官网补查；[Wiley current issue](https://onlinelibrary.wiley.com/toc/10982736/current)；Early View 未能读取 |
+| British Journal of Educational Technology (BJET) | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/14678535/0/0)及 current issue |
+| International Journal of STEM Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/40594/articles) |
+| Research in Science Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11165/articles) |
+| International Journal of Science and Mathematics Education (IJSME) | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10763/articles) |
+| Studies in Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 最新文章索引](https://www.tandfonline.com/action/showAxaArticles?journalCode=rsse20)的搜索索引快照，直接打开及 RSS 未能读取 |
+| Instructional Science | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11251/articles) |
+
+### 1. Journal of Science Education and Technology
+
+无新增。
+
+### 2. Physical Review Physics Education Research
+
+无新增。六篇候选仍为仅录用稿，暂不作为正式发表文章推送。
+
+### 3. International Journal of Science Education
+
+无新增（限 Crossref 可核实记录）；官网列表及 RSS 未能读取。
+
+### 4. Science Education
+
+无新增。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增（限 Crossref 和可访问的 current issue）。期次信息不计为文章。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。
+
+### 7. International Journal of STEM Education
+
+无新增。
+
+### 8. Research in Science Education
+
+无新增。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。
+
+### 10. Studies in Science Education
+
+无新增（限 Crossref 与官网搜索索引快照）；官网列表未能直接读取。
+
+### 11. Instructional Science
+
+无新增。可见勘误不计为新的研究文章。
+
+### 今日重点
+
+- **K-12 科学教育／STEM／教师教育**：本轮无可核实的新增，已推送文章不重复列出。
+- **科学概念学习／实验与探究**：APS 的录用稿暂缓，后续按正式发表日期重新核验。
+- **科学技术与 AI／学习科学／教学设计**：在本轮可核实来源中没有新文章；访问受限的期刊已在来源表逐项注明。
