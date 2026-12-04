@@ -15525,3 +15525,90 @@ Crossref 未发现新增；官网访问受限。
 - **K-12 科学教育／STEM／教师教育**：本轮无可核实的新增，已推送文章不重复列出。
 - **科学概念学习／实验与探究**：APS 的录用稿暂缓，后续按正式发表日期重新核验。
 - **科学技术与 AI／学习科学／教学设计**：在本轮可核实来源中没有新文章；访问受限的期刊已在来源表逐项注明。
+
+## 2026-12-04 推送
+
+### 推送记录
+
+- 推送日期：2026-12-04（Asia/Shanghai）。Crossref 主检索覆盖 2026-12-03 至 2026-12-04；补查覆盖 2026-11-20 至 2026-12-04（回溯 14 天，含端点）。补查收录首次在线发表于 12 月 2 日、此前未记录的文章一篇。
+- Crossref 按全部期刊 ISSN 合并 30 条候选：排除 21 条历史 DOI、6 篇 APS 仅录用稿及 1 条 JRST 期次信息。新增 2 篇，展开 2 篇，因单刊上限未展开 0 篇；无 DOI 缺失，未发现待裁决的疑似重复。有 1 篇未获取到 abstract。
+- GitHub同步：本地记录已保存，待推送。
+- GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
+
+| 期刊（优先级） | 新增 | 数据来源及核实情况 |
+|---|---:|---|
+| Journal of Science Education and Technology | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10956/articles) |
+| Physical Review Physics Education Research | 0 | Crossref + 14 天官网补查；[APS Recent](https://journals.aps.org/prper/recent) 与 [Accepted](https://journals.aps.org/prper/accepted) 对照，6 篇仅录用稿暂缓 |
+| International Journal of Science Education | 1 | Crossref + 14 天官网补查；[Taylor & Francis 最新文章快照](https://www.tandfonline.com/action/showAxaArticles?journalCode=tsed20)滞后，文章页直接访问受限；新增题录以 Crossref 为准 |
+| Science Education | 1 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/1098237x/0/0)未列该条，文章页直接访问受限；新增由 14 天 Crossref 补查确认 |
+| Journal of Research in Science Teaching (JRST) | 0 | Crossref + 14 天官网补查；[Wiley current issue](https://onlinelibrary.wiley.com/toc/10982736/current)；Early View 未能读取 |
+| British Journal of Educational Technology (BJET) | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/14678535/0/0) |
+| International Journal of STEM Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/40594/articles) |
+| Research in Science Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11165/articles) |
+| International Journal of Science and Mathematics Education (IJSME) | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10763/articles) |
+| Studies in Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 最新文章索引快照](https://www.tandfonline.com/action/showAxaArticles?journalCode=rsse20)最新可见日期为 11 月 15 日；实时列表访问受限 |
+| Instructional Science | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11251/articles)；勘误不是新研究 |
+
+### 1. Journal of Science Education and Technology
+
+无新增。
+
+### 2. Physical Review Physics Education Research
+
+无新增。6 篇候选仍为仅录用稿，不计正式发表。
+
+### 3. International Journal of Science Education
+
+#### 1. From interest to identity: a latent profile analysis of science achievement heterogeneity and motivational predictors among elementary students
+
+- 作者：Chenyu Shangguan、Siyao Xu、Ke Yong、Meixian Shan、Yafeng Zheng。
+- 首次在线发表：2026-12-03（Crossref）；DOI：10.1080/09500693.2026.2759983。
+- 数据来源：Crossref 主检索 + 14 天官网补查；官网快照未列该条，Crossref 未提供摘要，官网文章页访问受限。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读版中文摘要：仅能从题名确认，研究用潜在剖面分析考察小学生科学成就的差异及其动机预测因素，主题涉及科学兴趣与身份认同。样本规模、剖面数量、哪些因素能预测成就以及结论均未核实。
+- 文章链接：[DOI](https://doi.org/10.1080/09500693.2026.2759983)。
+
+### 4. Science Education
+
+#### 1. Contextualized Science Instruction and Student Learning in K–12: A Meta-Analysis
+
+- 作者：Michael Giamellaro、Joseph Taylor。
+- 首次在线发表：2026-12-02（Crossref）；DOI：10.1002/sce.70117。
+- 数据来源：Crossref + 14 天官网补查；文章与摘要由 Crossref 的 14 天补查取得，Wiley Early View 可见列表尚未显示该条。
+- 英文 abstract 要点（复述）：Across 80 K–12 experiments and quasi-experiments, contextualized science instruction showed larger pooled benefits for cognitive outcomes (g = 0.74) than for affective outcomes (g = 0.31). Analyses did not detect significant moderation by science domain, degree of contextualization, or intervention duration.
+- 易读版中文摘要：把科学内容和真实情境联系起来，能否帮助学生学得更好？作者汇总 80 项 K–12 实验与准实验，发现认知结果（如知识与技能）的平均效应较大（g = 0.74），情意结果（如动机）的平均效应较小但仍为正（g = 0.31）。没有检出学科、情境化程度或干预时长带来的显著差异，不等于这些做法彼此等效。对教学设计而言，结果支持认真考虑真实情境，但不能据此判定哪种情境或哪种探究活动最好。
+- 文章链接：[DOI](https://doi.org/10.1002/sce.70117)。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增（限 Crossref 与可访问的 current issue）。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。
+
+### 7. International Journal of STEM Education
+
+无新增。
+
+### 8. Research in Science Education
+
+无新增。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。
+
+### 10. Studies in Science Education
+
+无新增（限 Crossref 与官网搜索索引快照）。
+
+### 11. Instructional Science
+
+无新增。
+
+### 今日重点
+
+- **K–12 科学教育／教学设计**：80 项实验与准实验的元分析支持把科学内容与真实情境相连；认知结果的平均效应大于情意结果。
+- **STEM 学习动机／学习科学**：小学生科学成就剖面与动机预测值得关注，但目前只有题录，不能判断兴趣、身份认同与成就的具体关系。
+- **教师教育／科学概念学习／实验与探究**：元分析适合作为讨论情境选择的证据起点，但不能用其判断某一种实验或探究设计更优；本轮无直接研究 AI 教学的新文章。
