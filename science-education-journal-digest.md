@@ -15612,3 +15612,109 @@ Crossref 未发现新增；官网访问受限。
 - **K–12 科学教育／教学设计**：80 项实验与准实验的元分析支持把科学内容与真实情境相连；认知结果的平均效应大于情意结果。
 - **STEM 学习动机／学习科学**：小学生科学成就剖面与动机预测值得关注，但目前只有题录，不能判断兴趣、身份认同与成就的具体关系。
 - **教师教育／科学概念学习／实验与探究**：元分析适合作为讨论情境选择的证据起点，但不能用其判断某一种实验或探究设计更优；本轮无直接研究 AI 教学的新文章。
+
+## 2026-12-05 推送
+
+### 推送记录
+
+- 推送日期：2026-12-05（Asia/Shanghai）。Crossref 主检索：2026-12-04 至 2026-12-05（发表日及登记日）；14 天补查：2026-11-21 至 2026-12-05（含端点）。3 篇 IJSE 文章发表于 12 月 3 日、在本轮登记日检索中发现，以在线发表日为准。
+- 合并 33 条 Crossref 候选：22 条历史 DOI、6 篇 APS 仅录用稿、1 条 JRST 期次信息不重复或不计入。新增 4 篇，实际展开 4 篇，因单刊上限未展开 0 篇；无 DOI 缺失、无待裁决的疑似重复。3 篇未获取到 abstract。
+- GitHub同步：本地记录已保存，待推送。
+- GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
+
+| 期刊（优先级） | 新增 | 数据来源及核实情况 |
+|---|---:|---|
+| Journal of Science Education and Technology | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10956/articles) |
+| Physical Review Physics Education Research | 0 | Crossref + 14 天官网补查；[APS Recent](https://journals.aps.org/prper/recent)与 [Accepted](https://journals.aps.org/prper/accepted)；6 篇仅录用稿暂缓 |
+| International Journal of Science Education | 3 | Crossref + 14 天官网补查；[Taylor & Francis 列表快照](https://www.tandfonline.com/toc/tsed20/0/0)滞后，文章页访问受限；新增来自 Crossref 登记日期检索 |
+| Science Education | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/1098237x/0/0) |
+| Journal of Research in Science Teaching (JRST) | 0 | Crossref + 14 天官网补查；[Wiley current issue](https://onlinelibrary.wiley.com/toc/10982736/current)；Early View 未能读取，期次信息不计 |
+| British Journal of Educational Technology (BJET) | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/14678535/0/0) |
+| International Journal of STEM Education | 1 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/40594/articles)及文章页；摘要由官网取得 |
+| Research in Science Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11165/articles) |
+| International Journal of Science and Mathematics Education (IJSME) | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10763/articles) |
+| Studies in Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 列表快照](https://www.tandfonline.com/toc/rsse20/0/0)；实时列表未能读取 |
+| Instructional Science | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11251/articles)；勘误不计 |
+
+### 1. Journal of Science Education and Technology
+
+无新增。
+
+### 2. Physical Review Physics Education Research
+
+无新增。6 篇候选在 APS 官网仍为 Accepted，不计正式发表。
+
+### 3. International Journal of Science Education
+
+#### 1. Reciprocal longitudinal relations between student-perceived reasoned discursive engagement and achievement emotions in secondary physics classrooms
+
+- 作者：Wei Jia、Fan Chen、Gaowei Chen。
+- 首次在线发表：2026-12-03（Crossref）；DOI：10.1080/09500693.2026.2759208。
+- 数据来源：Crossref 主检索（迟登记补收）+ 14 天官网补查；官网快照未列该条，文章页未能读取。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读版中文说明（仅据题名）：研究关注中学物理课堂中，学生感知到的说理式讨论参与与成就情绪如何随时间相互关联。题名表明采用纵向视角；参与者、测量、关联方向及结果未核实。
+- 文章链接：[DOI](https://doi.org/10.1080/09500693.2026.2759208)。
+
+#### 2. Unpacking the relationship between science identity (in)congruence and science career aspirations among adolescents: a response surface analysis
+
+- 作者：Bin Tan、Bing Wei、Zhimeng Jiang。
+- 首次在线发表：2026-12-03（Crossref）；DOI：10.1080/09500693.2026.2771557。
+- 数据来源：Crossref 主检索（迟登记补收）+ 14 天官网补查；官网快照未列该条，文章页未能读取。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读版中文说明（仅据题名）：研究用响应面分析考察青少年的科学身份认同一致或不一致时，与科学职业志向有何关系。用于界定一致性的维度、样本以及哪种组合对应更高志向均未核实。
+- 文章链接：[DOI](https://doi.org/10.1080/09500693.2026.2771557)。
+
+#### 3. Students’ self-assessment practices in upper secondary science: teacher-initiated and performance-oriented
+
+- 作者：Ine Skorbakk、Maria Vetleseter Bøe、Sonja M. Mork、Siv M. Gamlem。
+- 首次在线发表：2026-12-03（Crossref）；DOI：10.1080/09500693.2026.2770811。
+- 数据来源：Crossref 主检索（迟登记补收）+ 14 天官网补查；官网快照未列该条，文章页未能读取。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读版中文说明（仅据题名）：研究关注高中科学课的学生自评。题名突出由教师发起、以表现为导向这两个方面；具体研究方法、课堂证据和作者如何解释这两个特征尚未核实。
+- 文章链接：[DOI](https://doi.org/10.1080/09500693.2026.2770811)。
+
+### 4. Science Education
+
+无新增。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增（限 Crossref 和可访问的当期目录）。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。
+
+### 7. International Journal of STEM Education
+
+#### 1. Beyond programming-centric STEM pathways: self-efficacy, contextual support, and UX career interest among computing undergraduates
+
+- 作者：Benjamin Kok Siew Gan、Eng Lieh Ouh。
+- 发表日期：2026-12-04（Springer 官网）；DOI：10.1186/s40594-026-00665-4。
+- 数据来源：Crossref + 14 天官网补查；摘要由 [Springer 文章页](https://link.springer.com/article/10.1186/s40594-026-00665-4)取得。
+- 英文 abstract 要点（复述）：A mixed-methods survey of 71 Singapore computing undergraduates found above-midpoint UX career interest and decision confidence, with a modest retrospectively reported increase in considering UX. Students cited interest, job prospects, and fit with their skills. Subgroup patterns were descriptive.
+- 易读版中文摘要：计算机专业学生会不会把用户体验（UX）视为编程之外的职业选择？研究者在两个学期对 71 名新加坡计算机科学与信息系统本科生做课后问卷，结合回顾式前后自评和开放题。学生总体对 UX 职业表现出一定兴趣与决策信心，自报课后考虑 UX 的程度略有上升；开放回答常提到个人兴趣、工作机会和技能是否匹配。研究提示课程与行业社群接触可作为扩展职业选择的设计方向，但自报的回顾性变化不能证明课程造成了提升，分组差异也只是探索性发现。
+- 文章链接：[DOI](https://doi.org/10.1186/s40594-026-00665-4)。
+
+### 8. Research in Science Education
+
+无新增。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。
+
+### 10. Studies in Science Education
+
+无新增（限 Crossref 与官网列表搜索快照）。
+
+### 11. Instructional Science
+
+无新增。
+
+### 今日重点
+
+- **K–12 科学教育／学习科学**：中学物理的说理讨论与成就情绪研究值得跟进；目前仅可核实选题及纵向视角。
+- **STEM 教育／职业选择**：两项研究分别关注青少年的科学身份与志向、计算机本科生对 UX 职业的考虑。后者有可读摘要，且须区分自报变化与因果效果。
+- **教师教育／教学设计**：高中科学自评研究把注意力放在教师如何发起自评以及学生评什么；暂缺摘要，不把题名当作教学效果证据。
+- **科学概念学习／实验与探究／科学技术与 AI**：本轮未核实有直接以这些主题为研究重点的新文章。
