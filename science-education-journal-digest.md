@@ -15725,7 +15725,7 @@ Crossref 未发现新增；官网访问受限。
 
 - 推送日期：2026-12-06（Asia/Shanghai）。Crossref 主检索：2026-12-05 至 2026-12-06（日粒度，含发表日与登记日）；补查：2026-11-22 至 2026-12-06（回溯 14 天，含端点）。
 - 主窗口无候选；补查合并得到 32 条 Crossref 候选，25 条历史 DOI、6 篇 APS 仅录用稿及 1 条 JRST 期次信息不计。新增 0 篇，展开 0 篇，因单刊上限未展开 0 篇；无 DOI 缺失或待确认的疑似重复。下表的零新增限于可核实的来源。
-- GitHub同步：本地记录已保存，待推送。
+- GitHub同步：推送成功；内容提交 hash：147747d13aac9f06137e0fe726ed0cb327700ba9（同步回执另行提交）。
 - GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
 
 | 期刊（优先级） | 新增 | 数据来源及核实情况 |
