@@ -15718,3 +15718,76 @@ Crossref 未发现新增；官网访问受限。
 - **STEM 教育／职业选择**：两项研究分别关注青少年的科学身份与志向、计算机本科生对 UX 职业的考虑。后者有可读摘要，且须区分自报变化与因果效果。
 - **教师教育／教学设计**：高中科学自评研究把注意力放在教师如何发起自评以及学生评什么；暂缺摘要，不把题名当作教学效果证据。
 - **科学概念学习／实验与探究／科学技术与 AI**：本轮未核实有直接以这些主题为研究重点的新文章。
+
+## 2026-12-06 推送
+
+### 推送记录
+
+- 推送日期：2026-12-06（Asia/Shanghai）。Crossref 主检索：2026-12-05 至 2026-12-06（日粒度，含发表日与登记日）；补查：2026-11-22 至 2026-12-06（回溯 14 天，含端点）。
+- 主窗口无候选；补查合并得到 32 条 Crossref 候选，25 条历史 DOI、6 篇 APS 仅录用稿及 1 条 JRST 期次信息不计。新增 0 篇，展开 0 篇，因单刊上限未展开 0 篇；无 DOI 缺失或待确认的疑似重复。下表的零新增限于可核实的来源。
+- GitHub同步：本地记录已保存，待推送。
+- GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
+
+| 期刊（优先级） | 新增 | 数据来源及核实情况 |
+|---|---:|---|
+| Journal of Science Education and Technology | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10956/articles) |
+| Physical Review Physics Education Research | 0 | Crossref + 14 天官网补查；[APS Recent](https://journals.aps.org/prper/recent) 与 [Accepted](https://journals.aps.org/prper/accepted) 对照；6 篇仅录用稿暂缓 |
+| International Journal of Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 最新文章索引快照](https://www.tandfonline.com/action/showAxaArticles?journalCode=tsed20)滞后，实时列表未能读取 |
+| Science Education | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/1098237x/0/0)；12 月 2 日元分析已入库 |
+| Journal of Research in Science Teaching (JRST) | 0 | Crossref + 14 天官网补查；[Wiley 当期目录](https://onlinelibrary.wiley.com/toc/10982736/current)；Early View 未能读取 |
+| British Journal of Educational Technology (BJET) | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/14678535/0/0)；可见快照较旧 |
+| International Journal of STEM Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/40594/articles) |
+| Research in Science Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11165/articles) |
+| International Journal of Science and Mathematics Education (IJSME) | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10763/articles) |
+| Studies in Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 最新文章索引快照](https://www.tandfonline.com/toc/rsse20/0/0)滞后，实时列表未能读取 |
+| Instructional Science | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11251/articles) |
+
+### 1. Journal of Science Education and Technology
+
+无新增。
+
+### 2. Physical Review Physics Education Research
+
+无新增。 6 篇候选仍为仅录用稿，不计正式发表。
+
+### 3. International Journal of Science Education
+
+无新增。 结论限 Crossref 与可见的官网索引快照。
+
+### 4. Science Education
+
+无新增。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增。 结论限 Crossref 与可访问的当期目录；期次信息不计。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。 结论限 Crossref 与可见的 Early View 快照。
+
+### 7. International Journal of STEM Education
+
+无新增。
+
+### 8. Research in Science Education
+
+无新增。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。
+
+### 10. Studies in Science Education
+
+无新增。 结论限 Crossref 与可见的官网索引快照。
+
+### 11. Instructional Science
+
+无新增。
+
+### 今日重点
+
+- **K–12 科学教育／教师教育／STEM**：本轮可核实来源无未记录的新发表文章，不重复推送。
+- **科学概念学习／实验与探究**：APS 的候选仍是录用稿，待正式发表再核验。
+- **科学技术与 AI／学习科学／教学设计**：可核实来源无新增；部分 Taylor & Francis 列表仅能查到快照，JRST Early View 未能读取。
