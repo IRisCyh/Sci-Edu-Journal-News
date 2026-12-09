@@ -15995,3 +15995,99 @@ Crossref 未发现新增；官网访问受限。
 - **学习科学／教学设计**：结构不明确的 AI 协作任务更常出现评价和监控；屏幕操作与动作可以补足只分析对话的盲区。
 - **STEM／教师教育**：TALIS 大样本把教师协作与导师、入职支持及领导力联系起来，但不支持因果解释；同伴网络研究则关注课程归属感与组队方式。
 - **K–12 STEM**：七年级 Exploding Dots 大规模试验未发现整体显著改善，分项建模信号值得继续验证。
+
+## 2026-12-09 推送
+
+### 推送记录
+
+- 推送日期：2026-12-09（Asia/Shanghai）。Crossref 主检索：2026-12-08 至 2026-12-09（日粒度，查发表与登记日期）；14 天补查：2026-11-25 至 2026-12-09（含端点）。
+- 合并 41 条候选：33 条历史 DOI、3 篇 APS 仅录用稿及 2 条期次信息不计。新增 3 篇，展开 3 篇，因单刊上限未展开 0 篇。无 DOI 缺失、无待确认的疑似重复；2 篇取得摘要，1 篇未获取到 abstract。无新增仅限本轮可核实来源。
+- GitHub同步：本地记录已保存，待推送。
+- GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
+
+| 期刊（优先级） | 新增 | 数据来源及核实情况 |
+|---|---:|---|
+| Journal of Science Education and Technology | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10956/articles) |
+| Physical Review Physics Education Research | 0 | Crossref + 14 天官网补查；[APS Recent](https://journals.aps.org/prper/recent) 与 [Accepted](https://journals.aps.org/prper/accepted) 对照；3 篇候选仍仅录用 |
+| International Journal of Science Education | 1 | Crossref + 14 天官网补查；[Taylor & Francis 列表快照](https://www.tandfonline.com/toc/tsed20/0/0)未见该条，文章页未能读取；新增由 Crossref 主检索取得 |
+| Science Education | 2 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/1098237x/0/0)核实发表日期；期次信息不计 |
+| Journal of Research in Science Teaching (JRST) | 0 | Crossref + 14 天官网补查；[Wiley 当期目录](https://onlinelibrary.wiley.com/toc/10982736/current)；Early View 未能读取，期次信息不计 |
+| British Journal of Educational Technology (BJET) | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/14678535/0/0) |
+| International Journal of STEM Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/40594/articles) |
+| Research in Science Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11165/articles) |
+| International Journal of Science and Mathematics Education (IJSME) | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10763/articles) |
+| Studies in Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 最新文章索引快照](https://www.tandfonline.com/toc/rsse20/0/0)；实时列表未能直接读取 |
+| Instructional Science | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11251/articles) |
+
+### 1. Journal of Science Education and Technology
+
+无新增。
+
+### 2. Physical Review Physics Education Research
+
+无新增。3 条候选仍为仅录用稿；录用日不作发表日。
+
+### 3. International Journal of Science Education
+
+#### 1. Assessing students’ attitudes towards experiments in the science classroom – development and application of a questionnaire
+
+- 作者：Daniel Laumann、Lisa Stinken-Rösner；首次在线发表：2026-12-08；DOI：10.1080/09500693.2026.2759979。
+- 数据来源：Crossref 主检索；14 天官网补查未取得文章摘要。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读版中文摘要：仅据题名，作者开发并应用问卷来测量学生对科学课堂实验的态度。样本、量表维度、信效度和实际结果未核实。
+- 主题：实验与探究／科学态度评价。
+- 文章链接：[DOI](https://doi.org/10.1080/09500693.2026.2759979)。
+
+### 4. Science Education
+
+#### 1. Orienting, Refining, and Supporting: How Discipline-Specific Probes Shape Academically Productive Science Talk
+
+- 作者：Liru Hu、Jiajun Wu、Ying Zhang、Yang Tao、Junjie Zhang、Pengjin Wang、Gaowei Chen；首次在线发表：2026-12-08；DOI：10.1002/sce.70118。
+- 数据来源：Crossref 摘要 + Wiley Early View 日期核验。
+- 英文 abstract 要点：In AI-simulated chemistry discussions, 39 Chinese teachers, including nine preservice teachers, used discipline-specific probes alongside general discussion moves. Analysis identified 11 probe types and three functions: directing attention, sharpening reasoning, and making the next step manageable.
+- 易读版中文摘要：39 名中国中学化学教师（含 9 名职前教师）在 AI 模拟课堂中带领灭火或反应速率讨论。研究者分析教师话语和刺激回忆资料，辨识出 11 类学科追问。除了让学生解释或回应同伴，教师会引入具体的化学概念、证据或表征，引导关注、细化推理，或帮助学生迈出下一步。这套框架可用来分析课堂话语，但在真实课堂的适用性和教师培训效果仍待检验。
+- 主题：K–12 科学教育／教师教育／化学概念与推理／AI。
+- 文章链接：[DOI](https://doi.org/10.1002/sce.70118)。
+
+#### 2. How Do Multilingual Learners Support One Another’s Science Engagement? Exploring Connective and Productive Disciplinary Engagement to Support Science Learning in an Afterschool STEM Program
+
+- 作者：Mavreen Rose S. Tuvilla、Casey E. Wright、Minjung Ryu；首次在线发表：2026-12-08；DOI：10.1002/sce.70116。
+- 数据来源：Crossref 摘要 + Wiley Early View 日期核验。
+- 英文 abstract 要点：An interaction analysis of four pairs of refugee-background Chin high-school students examined collaborative regional climate predictions. Flexible use of languages and other modes helped peers negotiate ideas, draw on different experiences, and hold one another accountable.
+- 易读版中文摘要：研究观察课后 STEM 项目中四对有难民背景的多语钦族高中生，分析他们合作预测不同地区未来气候变化的互动。学生通过协商观点、要求同伴说明理由以及灵活调动不同语言和表达方式，为彼此的经验与身份留出空间。这些案例提示，设计协作活动时可让学生使用多种语言和表达方式；研究没有比较或估计学习成绩的提升。
+- 主题：K–12 STEM／多语参与／学习科学与教学设计。
+- 文章链接：[DOI](https://doi.org/10.1002/sce.70116)。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增（限 Crossref 与可核实的官网目录）。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。
+
+### 7. International Journal of STEM Education
+
+无新增。
+
+### 8. Research in Science Education
+
+无新增。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。
+
+### 10. Studies in Science Education
+
+无新增（限 Crossref 与可核实的官网目录）。
+
+### 11. Instructional Science
+
+无新增。
+
+### 今日重点
+
+- **教师教育／AI／科学概念学习**：化学讨论研究区分了让学生有机会说话与用学科资源推进推理，适合拿来分析课堂提问，但不是 AI 培训成效试验。
+- **K–12 STEM／学习科学与教学设计**：多语学生的课后气候任务表明，允许学生灵活使用语言和表达方式，有助于看见他们如何支持彼此参与。
+- **实验与探究／科学态度评价**：实验态度问卷值得跟进；目前只能核实题录，不能判断量表是否适用于其他学段或课堂。
