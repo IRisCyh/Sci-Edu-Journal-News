@@ -16178,3 +16178,91 @@ Crossref 未发现新增；官网访问受限。
 - **K–12 科学教育／教学设计**：气候教育研究提示，讲清事实之外，还可让学生看到自己能做什么，以及这些行动为什么可能有用。
 - **教师教育／STEM 教育**：TIMSS 分析把教师的职业情绪与教学实践放在一起观察。学校对学业成功的重视程度是相关线索，不是因果结论。
 - **科学概念学习／学习科学**：气候研究区分知识、风险感知和行动信念，值得用来设计后续学习研究；本轮没有直接评估实验探究或 AI 教学效果的新文章。
+
+## 2026-12-12 推送
+
+### 推送记录
+
+- 推送日期：2026-12-12（Asia/Shanghai）。上次成功记录为 12 月 10 日，本期合并补查中间缺口。Crossref 主检索：2026-12-10 至 2026-12-12（日粒度，查发表与登记日期）；14 天官网与 Crossref 补查：2026-11-28 至 2026-12-12（含端点）。
+- 合并 40 条候选：30 条历史 DOI、5 条 APS 仅录用记录、1 条 APS 正式发表状态待核、2 条期次信息不计。新增 2 篇，展开 2 篇，因每刊上限未展开 0 篇。两篇均获得摘要，无 DOI 缺失或待确认的疑似重复。
+- APS 有一篇研究生项目研究在 Crossref 已有 12 月 11 日在线日期及卷期，但官网仍列在录用区，正式目录未见、正式文章页未能读取。依官网优先原则暂缓，不进入已推送 DOI 记录。
+- GitHub同步：本地记录已保存，待推送。
+- GitHub Pages：[Education Journal News](https://iriscyh.github.io/Sci-Edu-Journal-News/)。
+
+| 期刊（优先级） | 新增 | 数据来源及核实情况 |
+|---|---:|---|
+| Journal of Science Education and Technology | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10956/articles) |
+| Physical Review Physics Education Research | 0 | Crossref + 14 天官网补查；[APS Recent](https://journals.aps.org/prper/recent)、[当期目录](https://journals.aps.org/prper/issues/22/2)与[录用列表](https://journals.aps.org/prper/accepted)；5 篇仅录用、1 篇状态冲突，均暂缓 |
+| International Journal of Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 列表快照](https://www.tandfonline.com/toc/tsed20/0/0)；实时列表未能读取 |
+| Science Education | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/1098237x/0/0)；期次信息不计 |
+| Journal of Research in Science Teaching (JRST) | 1 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/10982736/0/0)核实发表日期；摘要来自 Crossref |
+| British Journal of Educational Technology (BJET) | 0 | Crossref + 14 天官网补查；[Wiley Early View](https://onlinelibrary.wiley.com/toc/14678535/0/0)；可见快照较旧 |
+| International Journal of STEM Education | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/40594/articles) |
+| Research in Science Education | 1 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11165/articles)与文章页；官网补齐摘要 |
+| International Journal of Science and Mathematics Education (IJSME) | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/10763/articles) |
+| Studies in Science Education | 0 | Crossref + 14 天官网补查；[Taylor & Francis 列表快照](https://www.tandfonline.com/toc/rsse20/0/0)；实时列表未能读取 |
+| Instructional Science | 0 | Crossref + 14 天官网补查；[Springer 文章列表](https://link.springer.com/journal/11251/articles) |
+
+### 1. Journal of Science Education and Technology
+
+无新增。
+
+### 2. Physical Review Physics Education Research
+
+无新增（按可核实的正式发表记录）；6 条候选暂缓。
+
+### 3. International Journal of Science Education
+
+无新增（限 Crossref 与可核实的官网快照）。
+
+### 4. Science Education
+
+无新增。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+#### 1. Care Is Not Extra: Black Teachers, Racialized Geographies, and the Politics of Precollege Engineering Education
+
+- 作者：Christopher G. Wright、Rasheda Likely、Colin Hennessy Elliott、Monet Harbison、Cindy Yovanov；首次在线发表：2026-12-10；DOI：10.1002/tea.70086。
+- 数据来源：Crossref 主检索及摘要 + Wiley Early View 在线日期核验。
+- 英文 abstract 要点（复述）：Eight interviews with four Black high-school engineering educators at one U.S. STEM magnet school were analyzed thematically. Teachers described care through relationship-building and community responsibility, responses to inequities in spaces and resources, and rethinking what qualifies as engineering knowledge and success.
+- 易读版中文摘要：美国一所 STEM 特色高中里的黑人工程教师，如何理解并实践对学生的关怀？研究对四位教师各访谈两次，分析出三类做法：以共同记忆和社区责任建立关系，发现并回应课堂空间和资源分配中的不公平，以及重新思考工程课如何定义知识、成功和失败。作者把关怀视为严谨工程教学的一部分；证据来自单校教师访谈，并未测量这些做法对学生成绩的影响。
+- 主题：K–12 STEM／教师教育／工程教育公平。
+- 文章链接：[DOI](https://doi.org/10.1002/tea.70086)。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增（限 Crossref 与可核实的官网快照）。
+
+### 7. International Journal of STEM Education
+
+无新增。
+
+### 8. Research in Science Education
+
+#### 1. Connecting Science Practice to Undergraduate Research Experiences
+
+- 作者：J. K. Haschenburger、Alexis Godet、Cynthia Lima；首次在线发表：2026-12-10；DOI：10.1007/s11165-026-10394-x。
+- 数据来源：Crossref 主检索 + Springer 官网摘要与在线日期核验。
+- 英文 abstract 要点（复述）：Surveys, focus groups, and posters from 38 students in a cohort-based undergraduate research experience were examined through a science-as-practice framework. Students reported gains in scientific knowledge and skills; prominent practices included conducting investigations, interpreting data, and communicating findings.
+- 易读版中文摘要：参加本科科研，学生具体练习了哪些科学实践？作者结合一所服务西裔学生院校中 38 名本科生的问卷、焦点小组和研究海报。学生自报科学知识和技能有所提升，最常参与的是实施调查、分析解读数据及交流结果。用这些做法来设计和评价科研项目，比只记学生是否参加过科研更具体；自报提升也不等同于独立测得的能力增长。
+- 主题：STEM／实验与探究／本科科研与教学设计。
+- 文章链接：[DOI](https://doi.org/10.1007/s11165-026-10394-x)。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。
+
+### 10. Studies in Science Education
+
+无新增（限 Crossref 与可核实的官网快照）。
+
+### 11. Instructional Science
+
+无新增。
+
+### 今日重点
+
+- **K–12 STEM／教师教育**：高中工程案例把关怀放进教学本身，尤其关注谁获得资源、哪些经验被承认为工程知识。
+- **实验与探究／教学设计**：本科科研研究把参与拆解成实施调查、分析数据和交流结果，便于设计可观察的学习目标。
+- **学习科学／科学概念学习**：读本科科研结果时，区分学生自报收获与独立测得的能力变化。本轮没有直接检验科学概念干预或 AI 教学效果的新文章。
