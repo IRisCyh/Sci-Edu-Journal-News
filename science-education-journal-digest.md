@@ -16266,3 +16266,74 @@ Crossref 未发现新增；官网访问受限。
 - **K–12 STEM／教师教育**：高中工程案例把关怀放进教学本身，尤其关注谁获得资源、哪些经验被承认为工程知识。
 - **实验与探究／教学设计**：本科科研研究把参与拆解成实施调查、分析数据和交流结果，便于设计可观察的学习目标。
 - **学习科学／科学概念学习**：读本科科研结果时，区分学生自报收获与独立测得的能力变化。本轮没有直接检验科学概念干预或 AI 教学效果的新文章。
+
+## 2026-12-12 推送（同日补发）
+
+### 推送记录
+
+- 推送日期：2026-12-12 08:57（北京时间触发）。Crossref 主检索：2026-12-12，同日早间推送后的复查（日期筛选按日粒度，结果与早间日志去重）；14 天官网及 Crossref 补查：2026-11-28 至 2026-12-12。
+- 本次比早间推送新增 1 篇，展开 1 篇，因每刊上限未展开 0 篇。早间已推送的 JRST 与 Research in Science Education 两篇不重推；未发现待确认的疑似重复或 DOI 缺失。
+- APS 官网现已确认早间暂缓的研究生项目论文正式发表，其余 5 条仍为录用记录。Wiley 两条期次信息不计。
+- GitHub同步：本地补发已保存，待推送。
+- GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
+
+### 1. Journal of Science Education and Technology
+
+无新增。Crossref + 14 天 [Springer 官网补查](https://link.springer.com/journal/10956/articles)。
+
+### 2. Physical Review Physics Education Research
+
+新增 1 篇。Crossref + 14 天 [APS Recent](https://journals.aps.org/prper/recent) 及[当期目录](https://journals.aps.org/prper/issues/22/2)补查；5 条[录用记录](https://journals.aps.org/prper/accepted)不计。
+
+#### 1. Data-driven by design: Building a reflective physics graduate program
+
+- 作者：Kevin Coldren、Diana Sachmpazidi
+- 日期：2026-12-11（APS 正式发表）
+- DOI：10.1103/g497-h3zw
+- 链接：https://journals.aps.org/prper/abstract/10.1103/g497-h3zw
+- 数据来源：Crossref 元数据；APS 正式文章页及 Recent 核实日期、状态与摘要。
+- 英文 abstract 要点：The authors used open-ended survey answers and focus-group interviews from 15 students to compare a new physics graduate program with a long-established astrophysics program at the same institution. Student accounts highlighted contrasts in isolation and coursework relevance. The researchers worked with program leaders to identify changes and propose an ongoing cycle of collecting feedback and acting on it.
+- 易读中文摘要：同一所大学里，新建的物理学研究生项目与较成熟的天体物理学项目，学生体验有哪些不同？作者分析了两项目共 15 名学生的开放式问卷和焦点小组访谈，发现他们在孤立感和课程是否贴合需求等方面的体验不同。研究团队随后与项目负责人讨论可采取的改进措施。文章提供的是收集反馈、讨论行动、再回访的改进思路；这项单校研究没有验证改进措施的长期效果。
+- 主题：高等 STEM 教育／物理教育研究／培养方案设计与学生支持。
+
+### 3. International Journal of Science Education
+
+无新增（限 Crossref 与可见的 [Taylor & Francis 官网快照](https://www.tandfonline.com/toc/tsed20/0/0)；实时目录未能读取）。Crossref + 14 天官网补查。
+
+### 4. Science Education
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/1098237x/0/0)；期次信息不计。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/10982736/0/0)；早间已推文章不重复，期次信息不计。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增（限 Crossref 与可见快照）。Crossref + 14 天 [Wiley Early View 快照补查](https://onlinelibrary.wiley.com/toc/14678535/0/0)。
+
+### 7. International Journal of STEM Education
+
+无新增。Crossref + 14 天 [Springer 官网补查](https://link.springer.com/journal/40594/articles)。
+
+### 8. Research in Science Education
+
+无新增。Crossref + 14 天 [Springer 官网补查](https://link.springer.com/journal/11165/articles)；早间已推文章不重复。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。Crossref + 14 天 [Springer 官网补查](https://link.springer.com/journal/10763/articles)。
+
+### 10. Studies in Science Education
+
+无新增（限 Crossref 与可见的 [Taylor & Francis 官网快照](https://www.tandfonline.com/toc/rsse20/0/0)；实时目录未能读取）。Crossref + 14 天官网补查。
+
+### 11. Instructional Science
+
+无新增。Crossref + 14 天 [Springer 官网补查](https://link.springer.com/journal/11251/articles)。
+
+### 今日重点
+
+- **高等 STEM 教育**：比较两个培养项目时，关注学生能否建立同伴联系，以及课程是否贴合他们的研究需要。
+- **培养方案设计**：开放式问卷与焦点小组帮助项目负责人把学生反馈转化为具体改进议题。
+- **证据边界**：这篇研究提供单校案例与改进框架，不是干预成效评估，也不直接检验 K-12 科学概念学习、实验探究或 AI 教学效果。
