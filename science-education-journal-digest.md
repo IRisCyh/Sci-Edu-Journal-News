@@ -16476,7 +16476,7 @@ Crossref 未发现新增；官网访问受限。
 - 推送日期：2026-12-15（北京时间）。Crossref 主检索覆盖 2026-12-14 至 2026-12-15（按日粒度，与历史日志去重）；官网和 Crossref 的 14 天补查覆盖 2026-12-01 至 2026-12-15。
 - 42 条 Crossref 候选中，31 条 DOI 已记录、5 条为 APS 仅录用、1 条是 Wiley 期次信息、5 篇为新增。本期展开 4 篇，因每刊上限未展开 1 篇（已记录 DOI）。无 DOI 缺失或待确认的疑似重复。
 - 各刊新增数和数据来源见下方。IJSE 展开的 3 篇未获取到 abstract；只写题名所示主题，不推断方法或结果。两本 Taylor & Francis 期刊的实时目录均未能读取。
-- GitHub同步：本地日志已保存，待推送。
+- GitHub同步：推送成功；内容提交 hash：7deac859e01537ea0a90072de865f5754db0df64（同步回执另行提交）。
 - GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
 
 ### 1. Journal of Science Education and Technology
