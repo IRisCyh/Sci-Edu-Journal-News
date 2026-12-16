@@ -16574,3 +16574,130 @@ Crossref 未发现新增；官网访问受限。
 - STEM 教育／教学设计：机器人综述指出，备课时间、设备资源、课程匹配度与学生认知负荷值得在开展项目前一起检查。长期能否持续仍缺少直接证据。
 - 科学解释／教育技术：一篇 IJSE 新文关注用学习进阶设计科学解释的自动评分。未获得摘要，尚不能判断评分准确性，也不能确认是否使用生成式 AI。
 - K-12 科学教育／教师教育：另两篇 IJSE 新文分别关注高中生气候行动意愿和职前科学教师的技术信念；当前只核实书目信息，不解读结果。
+
+## 2026-12-16 推送
+
+### 推送记录
+
+- 推送日期：2026-12-16（北京时间）。Crossref 主检索：2026-12-15 至 2026-12-16（日粒度，与历史日志去重）；官网与 Crossref 的 14 天补查：2026-12-02 至 2026-12-16。
+- 39 条 Crossref 候选中，28 条 DOI 已记录、4 条是 APS 仅录用记录、1 条是 Wiley 期次信息、6 篇为新增。展开 6 篇，因每刊上限未展开 0 篇；无 DOI 缺失或待确认的疑似重复。
+- 各刊新增数和数据来源见下方。2 篇未获取到 abstract，中文仅说明题名所示主题。Taylor & Francis 两刊实时目录未能读取。
+- GitHub同步：本地日志已保存，待推送。
+- GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
+
+### 1. Journal of Science Education and Technology
+
+新增 1 篇。Crossref + 14 天 [Springer 列表与摘要补查](https://link.springer.com/journal/10956/articles)。
+
+#### 1. Making the Tacit Visible: How Educators’ Knowledge and Beliefs Shape Enacted Practice in Technology-Mediated Teaching of Electric Circuits
+
+- 作者：Alejandro H. Espera Jr.、Nicole P. Pitterson
+- 日期：2026-12-15（首次在线）
+- DOI：10.1007/s10956-026-10380-y
+- 链接：https://link.springer.com/article/10.1007/s10956-026-10380-y
+- 数据来源：Crossref 主检索；Springer 核对作者、日期并补齐摘要。
+- 英文 abstract 要点：Interviews, recordings of 13 sessions, and course materials from four instructors across three introductory circuit courses were compared. Teachers drew on experience to make abstract ideas concrete and adapted when unfamiliar material, teaching oversights, or curriculum limits challenged their usual approaches. Digital records revealed aspects of practice, but the study did not test replay as a tool for teacher reflection.
+- 易读中文摘要：大学电路教师如何把自己知道、却不一定会说出来的知识用在课堂上？研究比较了 4 位教师在 3 门基础课程中的访谈、13 次教学录像和课程平台材料。教师既会用过往经验解释抽象概念，也会在熟悉的做法遇到陌生内容、教学疏漏或课程限制时调整。录像让研究者看到这些调整，但没有检验让教师回看录像能否改善教学。
+- 主题：物理概念教学／教师教育／数字教学记录。
+
+### 2. Physical Review Physics Education Research
+
+无新增。Crossref + 14 天 [APS Recent](https://journals.aps.org/prper/recent)、[当期目录](https://journals.aps.org/prper/issues/22/2)及[录用列表](https://journals.aps.org/prper/accepted)补查；4 条窗口内候选仍属录用。
+
+### 3. International Journal of Science Education
+
+新增 1 篇。Crossref 主检索 + 14 天 [Taylor & Francis 快照补查](https://www.tandfonline.com/toc/tsed20/0/0)；实时目录和新文摘要页未能读取。
+
+#### 1. Transformative versus integrative models: developing and validating an instrument for assessing science teachers’ PCK for the nature of science
+
+- 作者：Feng Deng、Juncheng Pu、Yiyue Hou、Lin Gan、Wanrong Lan、Daner Sun
+- 日期：2026-12-15（首次在线）
+- DOI：10.1080/09500693.2026.2776171
+- 链接：https://doi.org/10.1080/09500693.2026.2776171
+- 数据来源：Crossref 核对在线日期；Taylor & Francis 摘要页未能读取。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读中文摘要：题名显示，研究比较转化与整合两类模型，并开发用于评估科学教师如何教「科学本质」的学科教学知识（PCK）的工具。未获取到 abstract，不能核实样本、方法或验证结果。
+- 主题：科学本质／教师教育／测量工具。
+
+### 4. Science Education
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/1098237x/0/0)；期次信息不计。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/10982736/0/0)。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://bera-journals.onlinelibrary.wiley.com/toc/14678535/0/0)。
+
+### 7. International Journal of STEM Education
+
+新增 3 篇。Crossref + 14 天 [Springer 文章列表](https://link.springer.com/journal/40594/articles)与 DOI 文章页补查。其中 1 篇出版社标为 Comment，正文报告实证研究。
+
+#### 1. Students’ AI literacy and student–GenAI interaction patterns during GenAI-integrated scientific practices
+
+- 作者：Joonhyeong Park、Guangji Yuan、Farhan Ali、Samuel Tan、Zhenyi Huang
+- 日期：2026-12-16（首次在线）
+- DOI：10.1186/s40594-026-00661-8
+- 链接：https://link.springer.com/article/10.1186/s40594-026-00661-8
+- 数据来源：Crossref 核对在线日期；Springer 文章页提供摘要。
+- 英文 abstract 要点：The authors examined pre/post surveys and chatbot logs from 65 secondary students across three science lessons. Perceived AI literacy increased and interactions often centered on evaluating and refining knowledge claims. Network analysis found no statistically reliable relationship between group-level adjusted survey gains and overall interaction patterns, which differed across classroom and inquiry contexts.
+- 易读中文摘要：三位科学教师和 65 名中学生开展了三节融入生成式 AI 的科学课。研究者用前后问卷和聊天记录分析学生如何使用 AI。课后，学生自评的 AI 素养提高；聊天中，他们常在判断或修正 AI 提供的内容。不过，某组怎样与 AI 互动，并不能可靠地预测该组自评提高多少。案例提示教师给学生留出核查和讨论 AI 回答的机会，而不能把自评提高等同于能力提升。
+- 主题：K-12 科学教育／生成式 AI／科学探究。
+
+#### 2. Dueling cultural worlds: tensions between modeling practices and schooling norms
+
+- 作者：Sandra Huffman、Warren Seering、Milo D. Koretsky
+- 日期：2026-12-16（首次在线）
+- DOI：10.1186/s40594-026-00668-1
+- 链接：https://link.springer.com/article/10.1186/s40594-026-00668-1
+- 数据来源：Crossref 核对在线日期；Springer 文章页返回访问验证，未读取到摘要。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读中文摘要：题名显示，研究关注建模实践与学校制度或课堂惯例之间的张力。未获取到 abstract，不能核实研究场景、方法或发现。
+- 主题：STEM 教育／建模实践。
+
+#### 3. A design-based model for integrated STEM teacher professional development
+
+- 作者：Teruni Lamberg、Travis Olson、Rebecca Boncoddo、Mitchell Nathan
+- 日期：2026-12-15（首次在线）
+- DOI：10.1186/s40594-026-00670-7
+- 链接：https://link.springer.com/article/10.1186/s40594-026-00670-7
+- 数据来源：Crossref 与 Springer 原文；出版社标为 Comment，文章报告设计型研究。
+- 英文 abstract 要点：An iterative professional development program used nanoscience to connect mathematics and science for 107 K–8 teachers across four sites. Pre/post assessments showed gains in integrated knowledge. Recordings, reflections, and instructional artifacts illustrated how teachers used mathematics to explain science and how scientific contexts gave mathematical ideas a purpose.
+- 易读中文摘要：如何让小学和初中教师把数学用来解释科学现象，而不是把两科简单并排？研究团队在美国西部一州的四个地点，用纳米科学探究任务组织 107 名 K–8 教师培训。四地的科学与数学整合知识测验均呈现前后测提升；录像、反思和教学材料呈现了教师怎样连接两科。这些证据说明教师在培训中的变化，不等于已证实学生课堂效果。
+- 主题：K-8 STEM 教育／教师培训／探究与教学设计。
+
+### 8. Research in Science Education
+
+新增 1 篇。Crossref + 14 天 [Springer 列表与摘要补查](https://link.springer.com/journal/11165/articles)。
+
+#### 1. It is not Only About the Tools! Building Preservice Teachers’ Pedagogical and Content Knowledge in Indigenous Perspectives of Teaching Science
+
+- 作者：Sarika Kewalramani、Gerarda Richards、Anne Rohde
+- 日期：2026-12-15（首次在线）
+- DOI：10.1007/s11165-026-10395-w
+- 链接：https://link.springer.com/article/10.1007/s11165-026-10395-w
+- 数据来源：Crossref 与 Springer 原文核对在线日期及摘要。
+- 英文 abstract 要点：An eight-week early-childhood science unit brought Indigenous perspectives and sustainability into teacher education for 20 candidates. Interviews and assignment analysis showed reflection on new content and teaching knowledge, prior experience, and future planning. Sharing plans with peers supported collective learning and reported confidence.
+- 易读中文摘要：如何帮助幼儿教育职前教师把原住民族的知识视角融入科学课？20 名职前教师参加了八周课程。研究者访谈并分析作业，发现参与者反思了所学的科学与教学知识、自己的过往经历，以及将来的备课方式。交流教案使他们能彼此学习，并报告更有信心把日常科学与原住民族知识联系起来。研究观察的是课程参与者的反思与作业，不是他们日后在幼儿课堂的教学成效。
+- 主题：幼儿科学教育／教师教育／课程设计。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。Crossref + 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10763/articles)。
+
+### 10. Studies in Science Education
+
+无新增（限可查来源）。Crossref + 14 天 [Taylor & Francis 快照补查](https://www.tandfonline.com/action/showAxaArticles?journalCode=rsse20)；实时目录未能读取。
+
+### 11. Instructional Science
+
+无新增。Crossref + 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11251/articles)。
+
+### 今日重点
+
+- 科学概念学习／教师教育：电路课研究把隐性的教学判断与可观察的教学调整区分开，也说明录像并不能直接给出教师的内在理由。
+- 科学技术与 AI／探究学习：中学生自评 AI 素养提高，但与小组互动模式并没有可靠对应关系。学生核查、改正 AI 回答的过程值得观察。
+- K-8 STEM／教学设计：纳米科学培训案例让数学服务于解释科学现象，适合关注跨学科探究任务如何设计的读者。
+- 幼儿科学教育／教师教育：八周课程用共享教案和反思支持职前教师学习将原住民族知识视角融入科学教学。
