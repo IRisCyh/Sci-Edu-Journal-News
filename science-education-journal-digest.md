@@ -16935,3 +16935,113 @@ Crossref 未发现新增；官网访问受限。
 - 早间新增的 11 篇记录保留，本次没有尚未推送的文章。
 - APS 的七条候选仍属录用，待正式发表后再核。
 - 部分 Wiley、Springer 和 Taylor & Francis 实时目录未能读取；零新增不代表超出可查来源的完整情况。
+
+## 2026-12-26 推送
+
+### 推送记录
+
+- 推送日期：2026-12-26（北京时间）。上一份日志是 12 月 19 日的同日复核；Crossref 主检索覆盖 2026-12-19 至 2026-12-26（按日粒度，补查 20–25 日缺口），官网与 Crossref 的 14 天补查覆盖 2026-12-12 至 2026-12-26。
+- 34 条 Crossref 候选中，23 条 DOI 已记录，5 条 APS 尚未确认正式发表，6 篇确认新增。实际展开 4 篇；因每刊最多 3 篇，IJSE 另有 2 篇未展开并已记录 DOI。没有 DOI 缺失或待确认的疑似重复；展开的 4 篇均取得出版社摘要。
+- 各刊数量及来源见下。部分出版社实时目录不可读，零新增仅限可查来源。
+- GitHub同步：本地日志已保存，待推送。
+- GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
+
+### 1. Journal of Science Education and Technology
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10956/articles)，实时目录未能读取。
+
+### 2. Physical Review Physics Education Research
+
+无确认新增。Crossref 主检索；尝试 14 天 [APS Recent](https://journals.aps.org/prper/recent)、[当期目录](https://journals.aps.org/prper/issues/22/2)与[录用列表](https://journals.aps.org/prper/accepted)补查，实时页面无法读取。5 条候选的 Crossref 在线日期与录用日相同，均无卷期或文章号；其中 4 条上次核实为仅录用。这次未核实正式发表，暂不纳入，也不计入已推送 DOI。
+
+### 3. International Journal of Science Education
+
+新增 5 篇，展开 3 篇。Crossref + 14 天 [Taylor & Francis 最新文章快照](https://www.tandfonline.com/action/showAxaArticles?journalCode=tsed20)及原文摘要补查。
+
+#### 1. Using 3D-printed terrain models to support conceptual change: a pilot study of students’ understanding of contours on topographic maps
+
+- 作者：Oldřich Mokruša、Lenka Krajňáková、Martin Hanus
+- 日期：2026-12-22（首次在线）
+- DOI：10.1080/09500693.2026.2778644
+- 链接：https://www.tandfonline.com/doi/full/10.1080/09500693.2026.2778644
+- 数据来源：Crossref 核对 DOI；Taylor & Francis 原文快照核对在线日期与摘要。
+- 英文 abstract 要点：Fifty-five upper-secondary students completed hands-on activities with 3D-printed terrain. Their contour-map scores and confidence rose from pretest to posttest, with larger gains on more complex items. The single-group pilot cannot isolate the effect of the models.
+- 易读中文摘要：学生能不能把平面等高线和立体地形对应起来？55 名 15–16 岁学生用 3D 打印模型做操作活动，前后测显示答题表现和信心都提高，复杂题的进步比基础题更明显。但研究没有对照组，不能把进步单独归因于模型。
+- 主题：K-12 科学教育／空间概念学习／实体模型与教学设计。
+
+#### 2. Preservice science teachers’ attitudes towards science teaching in a microteaching-integrated laboratory course: a mixed methods study
+
+- 作者：Betul Ekiz-Kiran、Dekant Kiran
+- 日期：2026-12-22（首次在线）
+- DOI：10.1080/09500693.2026.2778646
+- 链接：https://www.tandfonline.com/doi/full/10.1080/09500693.2026.2778646
+- 数据来源：Crossref 核对 DOI；Taylor & Francis 原文快照核对在线日期与摘要。
+- 英文 abstract 要点：Fifteen preservice science teachers completed pre/post attitude surveys and six were interviewed at both points. Scores tended to decline, but no subscale change survived correction for multiple comparisons. Interviews suggested that practice brought more realistic expectations and new concerns about managing a lesson.
+- 易读中文摘要：在实验课试讲之后，职前教师评分较低，就意味着他们失去兴趣吗？研究比较了 15 人的前后问卷，并两次访谈其中 6 人。整体分数有下降趋势，但各分量表变化在多重比较校正后均不显著。访谈显示，一些人开始更具体地认识到课堂管理、时间和学科知识的要求。问卷下滑可能有多种解释，不能单独当作培训失败的证据。
+- 主题：教师教育／实验课／微格教学。
+
+#### 3. The nature of science in the Chilean science curriculum: approach or chimera?
+
+- 作者：Wilson González、Hernán Cofré
+- 日期：2026-12-22（首次在线）
+- DOI：10.1080/09500693.2026.2778645
+- 链接：https://www.tandfonline.com/doi/full/10.1080/09500693.2026.2778645
+- 数据来源：Crossref 核对 DOI；Taylor & Francis 原文快照核对在线日期与摘要。
+- 英文 abstract 要点：A content analysis of 198 learning objectives and 239 assessment indicators found references to the nature of science in 12.6% and 5%, respectively. References were usually implicit, showed little progression, and rarely addressed social or institutional dimensions.
+- 易读中文摘要：智利科学课程虽认可「科学本质」，但教学与评价文件落实到什么程度？研究分析了 198 项学习目标和 239 项评价指标，分别只有 12.6% 和 5% 涉及科学本质，而且多是隐含呈现。各学段缺少清晰递进，对科学的社会、文化和制度面向也较少着墨。研究分析的是课程文本，不是课堂实施。
+- 主题：K-12 科学课程／科学本质／课程与评价设计。
+
+另有 2 篇未展开（达每刊上限，DOI 记入去重）：
+
+- The role of consensus messaging in accepting the scientific perspective on issues with consensus uncertainty，Isa Marie Korfmacher、Marcus Hammann、Christiane Konnemann，2026-12-22，[DOI：10.1080/09500693.2026.2770812](https://doi.org/10.1080/09500693.2026.2770812)。
+- Belonging and science identity among physics and mathematics undergraduates in the UK: an intersectional mixed-methods study，Toluwalase Akanbi、Richard Brock、Eva Philippaki、Jeffrey Grube、Furqaan Yusaf、Carl Simela，2026-12-19，[DOI：10.1080/09500693.2026.2771556](https://doi.org/10.1080/09500693.2026.2771556)。
+
+### 4. Science Education
+
+无确认新增。Crossref 主检索；尝试 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/1098237x/0/0)，实时目录未能读取。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+新增 1 篇。Crossref + 14 天 [Wiley Early View 与原文摘要补查](https://onlinelibrary.wiley.com/toc/10982736/0/0)。
+
+#### 1. “I Started Noticing the Little Things”: Latina Preservice Teachers' Journeys Into STEM Education
+
+- 作者：Victor Kásper、Lama Z. Jaber
+- 日期：2026-12-23（首次在线）
+- DOI：10.1002/tea.70087
+- 链接：https://onlinelibrary.wiley.com/doi/10.1002/tea.70087
+- 数据来源：Crossref 与 Wiley Early View、正式文章摘要互证。
+- 英文 abstract 要点：A qualitative study followed the experiences of three Latina STEM teacher candidates at a historically white institution. They described gendered and racialized slights and isolation, while drawing on lived experience to advocate for more equitable teaching and preparation.
+- 易读中文摘要：三位拉丁裔 STEM 职前教师如何走进一个长期以白人为主的培养环境？她们的经历显示，种族与性别偏见及代表性不足让人感到孤立，也动摇了自信。同时，她们把自身经历转化为追求公平教学、服务学生社区的动力。三个案例可帮助教师教育项目识别制度障碍，但不代表所有拉丁裔职前教师。
+- 主题：STEM 教师教育／教育公平／职前教师。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无确认新增。Crossref 主检索；尝试 14 天 [Wiley Early View 补查](https://bera-journals.onlinelibrary.wiley.com/toc/14678535/0/0)，实时目录未能读取。
+
+### 7. International Journal of STEM Education
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/40594/articles)，实时目录未能读取。
+
+### 8. Research in Science Education
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11165/articles)，实时目录未能读取。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10763/articles)，实时目录未能读取。
+
+### 10. Studies in Science Education
+
+无确认新增（限可查来源）。Crossref + 14 天 [Taylor & Francis 目录快照补查](https://www.tandfonline.com/toc/RSSE20/current)，实时目录未能读取。
+
+### 11. Instructional Science
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11251/articles)，实时目录未能读取。
+
+### 今日重点
+
+- K-12 科学概念学习／教学设计：等高线研究把立体模型与地图解释结合起来。复杂题进步值得跟进，但需要有对照的研究才能判断模型的独立效果。
+- 教师教育／实验课：微格教学研究提示，刚开始试讲后没那么有把握，可能反映对课堂要求有了更具体的认识；问卷要结合访谈解读。
+- K-12 科学课程／评价：智利课程研究指出，把科学本质写进课程理念，不等于它已进入学习目标与评价标准。
+- STEM 教师教育／教育公平：JRST 的三个案例把教师培养中的代表性与归属感，连接到职前教师如何形成自己的公平教学目标。
