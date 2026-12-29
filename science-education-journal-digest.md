@@ -17127,3 +17127,85 @@ Crossref 未发现新增；官网访问受限。
 - K-12 科学教育／教师教育：备课时，可检查环境科学行动是否同时出现在学习目标、活动和评价里，而不是只写在课程理念中。
 - 探究学习／教学设计：JRST 发现教案更常强调环境知识。值得跟进如何让学生亲自提出问题、调查证据并参与行动。
 - 科学技术与 AI／STEM 教学：编程任务中，加入代码示例有短期效率优势，但学生更倾向只收提示。评价这类工具时，可把任务表现与独立解决问题的能力分开考察。
+
+## 2026-12-29 推送
+
+### 推送记录
+
+- 推送日期：2026-12-29（北京时间）。上次日志为 12 月 27 日。Crossref 主检索覆盖 2026-12-27 至 2026-12-29（按日粒度，补查 28 日）；官网与 Crossref 的 14 天补查覆盖 2026-12-15 至 2026-12-29。
+- 33 条 Crossref 候选中，25 条 DOI 已记录，5 条 APS 尚未确认正式发表，1 条 BJET 社论不计，确认新增 2 篇（JRST 研究论文和评论各 1 篇）。展开 2 篇，因每刊上限未展开 0 篇；无 DOI 缺失或待确认的疑似重复。评论未获取到 abstract。
+- 各刊来源与新增数见下。部分出版社实时目录不可读，零新增结论仅限可查来源。
+- GitHub同步：本地日志已保存，待推送。
+- GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
+
+### 1. Journal of Science Education and Technology
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10956/articles)，实时目录未能读取。
+
+### 2. Physical Review Physics Education Research
+
+无确认新增。Crossref 主检索；尝试 14 天 [APS Recent](https://journals.aps.org/prper/recent)、[当期目录](https://journals.aps.org/prper/issues/22/2)与[录用列表](https://journals.aps.org/prper/accepted)补查，实时页面未能读取。5 条候选在线日期等于录用日，且无卷期或文章号；未确认正式发表，暂不计入或写入去重 DOI。
+
+### 3. International Journal of Science Education
+
+无新增。Crossref + 14 天 [Taylor & Francis 目录快照补查](https://www.tandfonline.com/action/showAxaArticles?journalCode=tsed20)。
+
+### 4. Science Education
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/1098237x/0/0)。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+新增 2 篇（1 篇研究论文、1 篇 Comment）。Crossref + 14 天 [Wiley Early View 补查](https://bera-journals.onlinelibrary.wiley.com/toc/10982736/0/0)，均已核对首次在线日期。
+
+#### 1. Teachers Navigating Complex Phenomenon Adaptations to Localize a Storyline Unit
+
+- 作者：Emily M. Harris、Candice Guy-Gaytán、Lindsey Mohan
+- 日期：2026-12-27（Wiley 正式版本首次在线）
+- DOI：10.1002/tea.70084
+- 链接：https://doi.org/10.1002/tea.70084
+- 数据来源：Crossref 摘要；Wiley Early View 核实首次在线日期和类型（Research Article）。
+- 英文 abstract 要点：The authors examined 16 adaptations by 21 teachers in a fourth-grade earth science unit, drawing on materials, planning tools, and interviews. Most connected local phenomena to the intended science ideas. Only three of six changes to the unit’s anchor sustained a complete chain of sensemaking, underscoring the need to check conceptual fit and redesign evidence-gathering tasks.
+- 易读中文摘要：把四年级地球科学单元的核心现象换成本地例子，学生还能沿着证据一步步形成解释吗？研究分析了 21 名教师的 16 次改编，多数兼顾了地方关联与单元目标。但 6 次更换全单元核心现象的改编中，只有 3 次在设计和实施中保持了完整的解释过程。教师不仅要选学生熟悉的现象，还要核对背后的科学机制是否与单元概念相符，并据此重设计取证活动。研究分析的是改编与实施，不是学生成绩比较。
+- 主题：K-12 科学教育／地球科学概念／探究学习／教师教育与教学设计。
+
+#### 2. Strengthening Socioscientific Issues Through an Exploration of the Borders
+
+- 作者：Temitayo Kehinde Oni、Emily Adah、Elizabeth Dubberly、Robert Scott
+- 日期：2026-12-27（Wiley 正式版本首次在线）
+- DOI：10.1002/tea.70088
+- 链接：https://doi.org/10.1002/tea.70088
+- 数据来源：Crossref 书目信息；Wiley Early View 核实首次在线日期和类型（Comment）。
+- 英文 abstract 要点：未获取到 abstract。
+- 易读中文摘要：按题名，这是一篇从「边界」角度讨论如何深化社会性科学议题的评论。可读来源未提供摘要，正文未能读取，无法核实「边界」的具体含义或作者提出的论点。
+- 主题：社会性科学议题／科学教育评论。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。Crossref + 14 天 [Wiley Early View 快照补查](https://asistdl.onlinelibrary.wiley.com/toc/14678535/0/0)；1 条 Editorial 不计入。
+
+### 7. International Journal of STEM Education
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/40594/articles)，实时目录未能读取。
+
+### 8. Research in Science Education
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11165/articles)，实时目录未能读取。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10763/articles)，实时目录未能读取。
+
+### 10. Studies in Science Education
+
+无新增。Crossref + 14 天 [Taylor & Francis 最新文章快照补查](https://www.tandfonline.com/toc/rsse20/0/0)。
+
+### 11. Instructional Science
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11251/articles)，实时目录未能读取。
+
+### 今日重点
+
+- K-12 科学教育／概念学习：把核心现象换成本地例子时，先核对现象背后的机制是否仍能帮助学生理解原本的科学概念。
+- 探究学习／教学设计：改编不只是换案例；教师还要重新设计学生收集什么证据、怎样用它形成解释。
+- 教师教育：本研究观察的是已有一轮授课经验、且持续获得专业学习支持的教师。不宜把 16 次改编的结果直接推广到缺乏这些条件的课堂。
