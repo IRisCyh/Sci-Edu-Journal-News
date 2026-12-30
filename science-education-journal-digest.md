@@ -17209,3 +17209,85 @@ Crossref 未发现新增；官网访问受限。
 - K-12 科学教育／概念学习：把核心现象换成本地例子时，先核对现象背后的机制是否仍能帮助学生理解原本的科学概念。
 - 探究学习／教学设计：改编不只是换案例；教师还要重新设计学生收集什么证据、怎样用它形成解释。
 - 教师教育：本研究观察的是已有一轮授课经验、且持续获得专业学习支持的教师。不宜把 16 次改编的结果直接推广到缺乏这些条件的课堂。
+
+## 2026-12-30 推送
+
+### 推送记录
+
+- 推送日期：2026-12-30（北京时间）。Crossref 主检索覆盖 2026-12-29 至 2026-12-30（按日粒度，与历史日志去重）；官网与 Crossref 的 14 天补查覆盖 2026-12-16 至 2026-12-30。初始请求中的域名解析错误已逐项重试补齐。
+- 31 条 Crossref 候选中，23 条 DOI 已记录，5 条 APS 尚未确认正式发表，1 条 BJET 社论不计，确认新增 2 篇。展开 2 篇，因每刊上限未展开 0 篇；两篇均有 DOI 和摘要，无待确认的疑似重复。
+- 各刊新增数与来源见下；部分出版社实时目录不可读，零新增结论仅限可查来源。
+- GitHub同步：本地日志已保存，待推送。
+- GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
+
+### 1. Journal of Science Education and Technology
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10956/articles)，实时目录未能读取。
+
+### 2. Physical Review Physics Education Research
+
+新增 2 篇。Crossref + 14 天 [APS Forum on Education 出版列表补查](https://engage.aps.org/fed/resources/publications)，核验正式文章号 020171、020172；期刊 Recent 和当期页面未能读取。其余 5 条候选在线日期与录用日相同，且无正式卷期或文章号，暂不计入或写入去重 DOI。
+
+#### 1. Validity of LLM-as-a-judge is strongly task-dependent across physics assessment formats
+
+- 作者：Will Yeadon、Tom Hardy、Paul Mackay、Elise Agra
+- 日期：2026-12-29（正式在线，卷 22，文章号 020171）
+- DOI：10.1103/b5dd-p8v3
+- 链接：https://doi.org/10.1103/b5dd-p8v3
+- 数据来源：Crossref 摘要和在线日期；APS Forum on Education 出版列表核验正式文章号。
+- 英文 abstract 要点：Several LLMs were compared with human markers on structured physics questions, essays, and plot components. Rank agreement was stronger on structured questions and code-based plot components. On essays, examples brought average grades closer to human averages but barely improved the models’ ability to rank responses.
+- 易读中文摘要：大模型能不能给物理作业打分，取决于题型和你要求它做到什么。研究把多种模型的评分与人工评分比较，发现结构化题和可用代码检查的图表项目，排序一致性较好。物理论述题则不同：给模型看评分示例后，它打出的平均分可以接近人工平均分，却仍几乎分不出哪些回答更好。仅检查平均误差，不足以证明 AI 可以代替人工评阅开放题。
+- 主题：科学技术与 AI／物理教育／学习评价。
+
+#### 2. Two normalized gains, not one: How the choice of calculation changes the interpretation of physics education results
+
+- 作者：Daiki Nakamura
+- 日期：2026-12-29（正式在线，卷 22，文章号 020172）
+- DOI：10.1103/qk1w-q99t
+- 链接：https://doi.org/10.1103/qk1w-q99t
+- 数据来源：Crossref 摘要和在线日期；APS Forum on Education 出版列表核验正式文章号。
+- 英文 abstract 要点：Using two calibrations of the Force Concept Inventory and simulated populations, the study compares normalized gain computed from class averages with the mean of individual gains. The class-level calculation weights students by their room to improve; the results differ enough to change comparisons and syntheses.
+- 易读中文摘要：物理概念测验的「归一化增益」有两种常见算法：先求全班平均再算增益，或先算每位学生的增益再平均。前一种算法给前测较低、上升空间较大的学生更大权重；后一种每人权重相等。作者用力学概念测验的两套题目校准和模拟人群说明，即使学习情况相同，两种算法也可能给出不同结果，差异足以改变课程间比较。做研究综合时应写明算法、报告不确定性，不宜把两种指标直接合并。
+- 主题：科学概念学习／物理教育研究／测量与研究综合。
+
+### 3. International Journal of Science Education
+
+无新增（限可查来源）。Crossref + 14 天 [Taylor & Francis 最新文章快照补查](https://www.tandfonline.com/toc/tsed20/0/0)。
+
+### 4. Science Education
+
+无新增。Crossref + 14 天 [Wiley Early View 快照补查](https://onlinelibrary.wiley.com/toc/1098237x/0/0)。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/10982736/0/0)。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。Crossref + 14 天 [Wiley Early View 快照补查](https://asistdl.onlinelibrary.wiley.com/toc/14678535/0/0)；1 条 Editorial 不计入。
+
+### 7. International Journal of STEM Education
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/40594/articles)，实时目录未能读取。
+
+### 8. Research in Science Education
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11165/articles)，实时目录未能读取。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。Crossref + 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10763/articles)。
+
+### 10. Studies in Science Education
+
+无新增（限可查来源）。Crossref + 14 天 [Taylor & Francis 最新文章快照补查](https://www.tandfonline.com/toc/rsse20/0/0)。
+
+### 11. Instructional Science
+
+无确认新增。Crossref 主检索；尝试 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11251/articles)，实时目录未能读取。
+
+### 今日重点
+
+- 科学技术与 AI／学习评价：评分均值接近人工，不代表模型能正确区分论述质量。评估 AI 时应分题型检验排序一致性。
+- 科学概念学习／物理测量：两种归一化增益并不等价，其中班级算法更看重前测较低、上升空间较大的学生。
+- STEM 教育研究／教学评价：比较不同课堂或汇总文献前，先核对各结果使用的算法、测验版本和不确定性。
