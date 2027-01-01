@@ -17301,7 +17301,7 @@ Crossref 未发现新增；官网访问受限。
 - 补充检索：2026-12-18 至 2027-01-01；Crossref 在线及出版日期核对，并补查出版社最新目录或可访问快照。Science Education 的一项出版日期补充请求遇到 429；在线日期检索及 Wiley Early View 可查。
 - 新增（按优先级）：1. JSET 0；2. PRPER 0；3. IJSE 0；4. Science Education 0；5. JRST 0；6. BJET 1；7. IJSTEM 0；8. RISE 0；9. IJSME 0；10. SSE 0；11. Instructional Science 0。各刊来源见分组；0 表示可查来源无确认新增。
 - 实际展开 1 篇；因每刊上限未展开 0 篇。已按历史日志的 DOI 和标题去重；BJET 的 Crossref 与 Wiley 记录为同一篇，已合并。未发现合格候选缺失 DOI。另排除 1 条期次信息、1 篇经官网确认为 Editorial 的记录；APS 5 条录用阶段候选继续暂缓。
-- GitHub同步：本地日志已保存，待推送。
+- GitHub同步：推送成功；内容提交 hash：726c87d6754a89ccbb5578d8ec8498983610fea6（同步回执另行提交）。
 - GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
 
 ### 1. Journal of Science Education and Technology
