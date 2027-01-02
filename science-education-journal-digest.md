@@ -17364,3 +17364,65 @@ Crossref 未发现新增；官网访问受限。
 - 科学技术与 AI：BJET 实验改变的是反馈来源标签，反馈内容相同；结果不是教师写得比 AI 好。
 - 学习科学：学生感到反馈提供者更用心时，更可能认为反馈有用、易于行动。这里的「用心」是学生的感知，不是对教师实际用时的测量。
 - 教学设计：试用 AI 反馈时，可以把学生对反馈的评价与实际修订分开测量。本研究样本为大学生，不宜直接推广到 K–12。
+
+## 2027-01-02 推送
+
+### 推送记录
+
+- 推送日期：2027-01-02（北京时间）。
+- 主检索：2027-01-01 至 2027-01-02，按 11 刊 ISSN 查 Crossref 新登记，结合在线及出版日期核对正式发表时间。
+- 补充检索：2026-12-19 至 2027-01-02，查 Crossref 在线及出版日期，并复核出版方最新目录或可访问的官网快照。
+- 新增（依优先级）：1. JSET 0；2. PRPER 0；3. IJSE 0；4. Science Education 0；5. JRST 0；6. BJET 0；7. IJSTEM 0；8. RISE 0；9. IJSME 0；10. SSE 0；11. Instructional Science 0。各刊数据来源及访问限制见下；0 表示已核验来源未确认新增。
+- 实际展开 0 篇；因每刊上限未展开 0 篇。按 DOI 排除历史重复，包括昨天已推送的 BJET 文章；未发现待判定的重复文章或合格候选缺 DOI。另排除期次信息、社论各 1 条；APS 录用候选未获正式发表确认。
+- GitHub同步：本地日志已保存，待推送。
+- GitHub Pages：https://iriscyh.github.io/Sci-Edu-Journal-News/
+
+### 1. Journal of Science Education and Technology
+
+无新增。Crossref + 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10956/articles)。
+
+### 2. Physical Review Physics Education Research
+
+无确认新增。Crossref + 14 天 [APS Forum on Education 出版列表补查](https://engage.aps.org/fed/resources/publications)；期刊 Recent、卷期和 RSS 未能直接读取。窗口内 1 条候选的在线日期仍等于录用日，且无卷期或文章号；上期其余 4 条暂缓候选也未取得正式发表证据。
+
+### 3. International Journal of Science Education
+
+无新增（限可查来源）。Crossref + 14 天 [Taylor & Francis 期刊首页最新文章快照](https://www.tandfonline.com/tsed20)；最新文章目录未能直接读取。
+
+### 4. Science Education
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/1098237x/0/0)。
+
+### 5. Journal of Research in Science Teaching (JRST)
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://onlinelibrary.wiley.com/toc/10982736/0/0)；1 条期次信息不计入。
+
+### 6. British Journal of Educational Technology (BJET)
+
+无新增。Crossref + 14 天 [Wiley Early View 补查](https://bera-journals.onlinelibrary.wiley.com/toc/14678535/0/0)；12 月 31 日上线的反馈研究昨天已推送，另有 1 篇社论不计入。
+
+### 7. International Journal of STEM Education
+
+无新增。Crossref + 14 天 [SpringerOpen 文章列表补查](https://link.springer.com/journal/40594/articles)。
+
+### 8. Research in Science Education
+
+无新增。Crossref + 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11165/articles)。
+
+### 9. International Journal of Science and Mathematics Education (IJSME)
+
+无新增。Crossref + 14 天 [Springer 文章列表补查](https://link.springer.com/journal/10763/articles)。
+
+### 10. Studies in Science Education
+
+无新增（限可查来源）。Crossref + 14 天 [Taylor & Francis 期刊首页最新文章快照](https://www.tandfonline.com/journals/rsse20)；最新文章目录未能直接读取。
+
+### 11. Instructional Science
+
+无新增。Crossref + 14 天 [Springer 文章列表补查](https://link.springer.com/journal/11251/articles)。
+
+### 今日重点
+
+- K–12 科学教育、STEM 教育、教师教育、科学概念学习及实验／探究学习：本期没有确认新增可推荐。
+- 科学技术与 AI、学习科学和教学设计：BJET 的反馈来源标签研究已在 1 月 1 日推送，本期不重复。
+- 物理教育：APS 的录用记录继续暂缓；待核实正式在线版本后再纳入。
